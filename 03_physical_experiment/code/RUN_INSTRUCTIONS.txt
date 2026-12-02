@@ -1,0 +1,90 @@
+Six-robot physical experiment
+=============================
+
+Formal parameters
+-----------------
+
+  N       = 6
+  Nc      = 3
+  D0      = 0.60 m
+  D       = 0.76 m
+  R       = 0.80 m
+  alpha   = 0.285
+  v_breve = 0.07 m/s
+  v_bar   = 0.073 m/s
+  e_bar   = 0.003
+  M       = 8 updates
+
+The launcher token `nc4` is a compatibility name and does not change Nc.
+
+1. Check the hardware
+---------------------
+
+- Power on the six robot computers.
+- Confirm that all six robots appear in Motive with the configured rigid-body
+  IDs.
+- Confirm that the ground station can reach every robot.
+- Start the NatNet pose source and verify pose messages from all six robots.
+- Verify that each chassis bridge has opened its serial port.
+
+2. Build the ROS 2 workspace
+----------------------------
+
+From the ground-station directory:
+
+  bash compile.sh
+
+The build uses ROS 2 Jazzy and the supplied source tree.
+
+3. Set remote credentials
+-------------------------
+
+  export SSHPASS='your-password'
+  export TAC_CAR_PASSWORD='your-password'
+
+4. Prepare the experiment
+-------------------------
+
+Run the preparation step from the ground-station directory:
+
+  bash exp.sh 6 --iter8 --roundbar --nc4
+
+This restarts the six agents, writes the K_b override `0.285`, and checks the
+latched experiment parameters.
+
+5. Start the demonstration
+--------------------------
+
+  bash start_demo.sh
+
+A keyboard window opens. Its controls are:
+
+  ENTER or UP            enable the agents
+  UP/DOWN/LEFT/RIGHT     select the target group
+  BACKSPACE              stop all robots
+
+Leave 60 to 90 seconds for each target group.
+
+6. Collect data
+---------------
+
+Press BACKSPACE, then stop the demonstration. Collect the logs with:
+
+  bash exp.sh 6 --iter8 --roundbar --nc4 --collect <label>
+
+The data are written under:
+
+  ~/桌面/实验数据记录/MMDD_HHMM_<label>/
+
+7. Reprocess the data
+---------------------
+
+Use the MATLAB scripts in `03_physical_experiment/processing_code`.
+
+Safety
+------
+
+- Keep people clear of the robots during every powered test.
+- Test BACKSPACE and the chassis watchdog before normal operation.
+- Do not run two goal publishers or two agents for the same robot.
+- Do not commit passwords, logs, rosbag files, or machine-specific data.

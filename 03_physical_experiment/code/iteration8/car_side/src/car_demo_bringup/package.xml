@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>car_demo_bringup</name>
+  <version>0.1.0</version>
+  <description>launch 聚合包: 地面端 ground.launch / 车载端 car_side.launch / natnet.launch / 全链路自测 rehearsal.launch / 记录器</description>
+  <maintainer email="dev@example.com">car3</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>car_agent</exec_depend>
+  <exec_depend>chassis_bridge</exec_depend>
+  <exec_depend>ground_station</exec_depend>
+  <exec_depend>fake_mocap</exec_depend>
+  <exec_depend>natnet_client</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

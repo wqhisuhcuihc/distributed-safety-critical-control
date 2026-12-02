@@ -1,0 +1,37 @@
+# MATLAB editor and runtime artifacts
+*.asv
+*.autosave
+slprj/
+codegen/
+
+# Python cache and accidental shell redirects
+__pycache__/
+*.pyc
+$null
+
+# Local operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated build and rerun outputs
+build/
+install/
+log/
+results_rerun/
+
+# Result data and processed figures are generated locally
+01_paper_simulation_N20/data/
+01_paper_simulation_N20/figures/
+01_paper_simulation_N20/trajectory_snapshots/
+02_extended_simulation/data/
+02_extended_simulation/figures/
+03_physical_experiment/data/
+03_physical_experiment/results/
+01_paper_simulation_N20/code/results/
+01_paper_simulation_N20/code/figures/
+01_paper_simulation_N20/code/trajectory_snapshots/
+**/communication_components*.png
+
+# Machine-specific robot/network files
+car_macs.txt

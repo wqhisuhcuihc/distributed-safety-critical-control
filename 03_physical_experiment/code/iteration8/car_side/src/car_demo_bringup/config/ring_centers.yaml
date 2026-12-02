@@ -1,0 +1,41 @@
+# ============================================================================
+# 演示几何/实验参数(controller_host 与 fake_mocap 共用同源数值,改一处请同步)
+#
+# 坐标系: 新约定(见 car_demo_common/frame_convention.hpp):
+#   世界 x = natnet x, 世界 y = -natnet z;旧 ROS1 帧圆心 (x,y) 换算到新帧为 (y,-x)。
+# 旧帧圆心: {(0.00, 0.18), (-0.15, -0.09), (0.15, -0.09)}  (pyytest_ground_ws ground.cpp)
+# 新帧圆心: {(0.18, 0.00), (-0.09, 0.15), (-0.09, -0.15)}  (下面 ring_centers)
+#
+# v_ring 注意: ROS1 ground.cpp 原值为 [0.2, 0.4, 0.6],但第 3 环预瞄速度 0.6 m/s
+#   恰等于 Limit_velocity(0.6 m/s) 的速度上限 —— 纯 P 无前馈的追点控制在临界上
+#   会螺旋发散(旧系统要么用「前馈」主机编码切线速度 vr,要么真实底盘有裕量)。
+#   新系统默认留 10% 裕量 [0.2, 0.35, 0.5];要与 ROS1 逐参数一致请改回
+#   [0.2, 0.4, 0.6](此时需同时启用 agent read_vr + 前馈主机,或接受临界表现)。
+# ============================================================================
+controller_host:
+  ros__parameters:
+    N: 6
+    traj_radius: 1.8
+    v_ring: [0.2, 0.35, 0.5]
+    ring_centers: [0.18, 0.0, -0.09, 0.15, -0.09, -0.15]   # [cx0,cy0, cx1,cy1, cx2,cy2]
+    # 实验参数(与 ground.cpp 同值)
+    lambda_default: 0.0
+    tau_lambda: 0.4
+    Ds: 0.6
+    wifi_distance: 2.5
+    t_cal: 0.2
+    K_a: 3.0
+    Maxiter: 5
+    Limit_velocity: 0.6
+    encode_maxiter_slot: "y"
+
+fake_mocap:
+  ros__parameters:
+    n_bodies: 6
+    mode: "follow_vsafe"
+    rate: 100.0
+    yaw_rate_gain: 0.01
+    noise_std: 0.0
+    traj_radius: 1.8
+    v_ring: [0.2, 0.35, 0.5]
+    ring_centers: [0.18, 0.0, -0.09, 0.15, -0.09, -0.15]
