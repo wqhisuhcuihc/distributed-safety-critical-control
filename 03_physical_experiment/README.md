@@ -15,6 +15,16 @@ per scenario matching Figures 12 and 13, respectively:
 The arrow keys refer to the predefined configurations in the experiment
 code, rather than the robots' directions of motion.
 
+## Experiment videos
+
+The [video/](video/) folder contains the recordings for the two scenarios:
+
+- [Scenario1.mp4](video/Scenario1.mp4): scenario 1, from the Up-key configuration to the Down-key configuration.
+- [Scenario2.mp4](video/Scenario2.mp4): scenario 2, from the Left-key configuration to the Right-key configuration.
+
+The videos use Git LFS, like the other MP4 files in this repository.
+After cloning, run `git lfs pull` to download the video files.
+
 ## Manuscript parameters
 
 ```text

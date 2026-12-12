@@ -17,7 +17,7 @@ self-contained parts:
 |---|---|---|
 | Paper simulation | MATLAB | Four result figures and one MP4 |
 | Extended simulation | MATLAB | 100 figures + 25 MP4 files |
-| Physical experiment | ROS 2/C++ + MATLAB processing | Eight result figures across two scenarios |
+| Physical experiment | ROS 2/C++ + MATLAB processing | Eight result figures and two MP4 files across two scenarios |
 
 The simulations write their result files locally. The physical processing
 scripts read locally collected logs.
