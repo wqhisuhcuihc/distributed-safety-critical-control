@@ -22,8 +22,7 @@ kp             = 0.4
 simulation time = 120 s
 ```
 
-The repository includes the source, one animation, the processed figures, and
-the trajectory snapshots.
+The repository includes the source, one animation, and the processed figures.
 
 [results_figures/](results_figures/) contains four JPG images matching
 Figure 6(a)-(d) in the manuscript:
@@ -33,8 +32,7 @@ Figure 6(a)-(d) in the manuscript:
 - `Computing error Simulation.jpg`
 - `Maximum number of agents in any connected subgraph Simulation.jpg`
 
-[trajectory_snapshots/](trajectory_snapshots/) contains the four trajectory
-snapshots, with PNG and JPG copies. Re-running the source writes new local output.
+Re-running the source writes new local output.
 
 ## Rerun the simulation
 
