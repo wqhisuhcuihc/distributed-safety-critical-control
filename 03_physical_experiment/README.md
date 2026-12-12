@@ -4,7 +4,8 @@ This directory contains the six-robot experiment software and the processed
 result figures.
 
 [results_figures/](results_figures/) contains the processed figures for the
-two experimental scenarios presented in the paper:
+two experimental scenarios presented in the paper, with four JPG images
+per scenario matching Figures 12 and 13, respectively:
 
 | Folder | Initial configuration | Target configuration |
 |---|---|---|

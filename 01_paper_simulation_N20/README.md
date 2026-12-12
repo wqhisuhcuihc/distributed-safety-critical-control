@@ -25,9 +25,16 @@ simulation time = 120 s
 The repository includes the source, one animation, the processed figures, and
 the trajectory snapshots.
 
-`results_figures/` contains the processed figures. Its `trajectory_snapshots/`
-subdirectory contains the four trajectory snapshots. Re-running the source
-writes new local output.
+[results_figures/](results_figures/) contains four JPG images matching
+Figure 6(a)-(d) in the manuscript:
+
+- `N20_cross_curve1_minimum_distance.jpg`
+- `N20_cross_curve2_maximum_speed.jpg`
+- `N20_cross_curve3_iteration_error.jpg`
+- `N20_cross_curve4_maximum_component.jpg`
+
+[trajectory_snapshots/](trajectory_snapshots/) contains the four trajectory
+snapshots, with PNG and JPG copies. Re-running the source writes new local output.
 
 ## Rerun the simulation
 
