@@ -28,10 +28,10 @@ the trajectory snapshots.
 [results_figures/](results_figures/) contains four JPG images matching
 Figure 6(a)-(d) in the manuscript:
 
-- `N20_cross_curve1_minimum_distance.jpg`
-- `N20_cross_curve2_maximum_speed.jpg`
-- `N20_cross_curve3_iteration_error.jpg`
-- `N20_cross_curve4_maximum_component.jpg`
+- `Minimum Distance Simulation.jpg`
+- `Velocity bound Simulation.jpg`
+- `Computing error Simulation.jpg`
+- `Maximum number of agents in any connected subgraph Simulation.jpg`
 
 [trajectory_snapshots/](trajectory_snapshots/) contains the four trajectory
 snapshots, with PNG and JPG copies. Re-running the source writes new local output.

@@ -13,14 +13,13 @@ code, rather than the robots' directions of motion.
 
 Each scenario folder contains four JPG images matching manuscript
 Figure 12(a)-(d) for `scenario1` and Figure 13(a)-(d) for `scenario2`.
-The filename suffixes identify the panels:
+The original filenames identify the panels:
 
-| Suffix | Panel | Quantity |
+| Filename in scenario1 | Filename in scenario2 | Panel |
 |---|---|---|
-| `curve1_minimum_distance.jpg` | (a) | Minimum inter-agent distance |
-| `curve2_maximum_speed.jpg` | (b) | Velocity infinity norm |
-| `curve3_iteration_error.jpg` | (c) | Iteration error |
-| `curve4_maximum_component.jpg` | (d) | Maximum number of agents in any connected subgraph |
+| `Minimum Distance Experiment1_big.jpg` | `Minimum Distance Experiment2_big.jpg` | (a) |
+| `Velocity bound Experiment1_big.jpg` | `Velocity bound Experiment2_big.jpg` | (b) |
+| `Computing error Experiment1_big.jpg` | `Computing error Experiment2_big.jpg` | (c) |
+| `Maximum number of agents in any connected subgraph Experiment1_big.jpg` | `Maximum number of agents in any connected subgraph Experiment2_big.jpg` | (d) |
 
-Filenames start with `N6_scenario1_` or `N6_scenario2_`. The reference lines
-shown in the manuscript are retained.
+The reference lines shown in the manuscript are retained.
