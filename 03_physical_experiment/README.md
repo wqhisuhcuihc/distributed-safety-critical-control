@@ -3,7 +3,16 @@
 This directory contains the six-robot experiment software and the processed
 result figures.
 
-`results_figures/` contains the processed figures.
+[results_figures/](results_figures/) contains the processed figures for the
+two experimental scenarios presented in the paper:
+
+| Folder | Initial configuration | Target configuration |
+|---|---|---|
+| [scenario1](results_figures/scenario1/) | Configuration associated with the Up arrow key | Configuration associated with the Down arrow key |
+| [scenario2](results_figures/scenario2/) | Configuration associated with the Left arrow key | Configuration associated with the Right arrow key |
+
+The arrow keys refer to the predefined configurations in the experiment
+code, rather than the robots' directions of motion.
 
 ## Manuscript parameters
 
@@ -42,10 +51,6 @@ export TAC_CAR_MACS_FILE="$HOME/car_macs.txt"  # optional wake-on-LAN table
 ```
 
 Do not commit credentials or machine-specific network files.
-
-The launch flag `--nc4` and ROS workspace name containing `nc4` are
-compatibility names. They do not set the control parameter; `Nc` is configured
-as `3`.
 
 The ROS 2 source and Python launch files are included in full. Running or
 building the hardware stack requires the matching ROS 2 installation,

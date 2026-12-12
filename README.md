@@ -114,14 +114,9 @@ git lfs pull
 
 ## Physical-experiment safety
 
-The ROS 2 launcher uses the token `nc4` as a compatibility name. This token
-does not set the control parameter; `Nc` is configured as `3` in the
-experiment parameters.
-
 Before any hardware run:
 
 - verify the robot IDs, rigid-body names, serial ports, and network addresses;
-- set robot credentials through environment variables, never in tracked files;
 - start with the chassis bridge watchdog and emergency-stop path enabled;
 - keep people clear of the robots during motion.
 
