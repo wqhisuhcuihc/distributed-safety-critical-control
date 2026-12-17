@@ -1,7 +1,7 @@
 # Distance-Dependent Cooperative Safety-Critical Control with Distributed Optimization
 
 This repository contains the code, manuscript figures, and animations
-for the numerical and physical experiments. It is organized as four
+for the numerical and physical experiments. It is organized as three
 self-contained parts:
 
 1. `01_paper_simulation_N20`: the N=20 numerical experiment shown in the main
@@ -10,7 +10,6 @@ self-contained parts:
    N=20, 32, 64, 96 and 128 in five scenarios.
 3. `03_physical_experiment`: the six-robot physical experiment, its processing
    tools, and its result figures.
-4. `04_Manuscript`: [Manuscript (PDF)](04_Manuscript/Manuscript.pdf).
 
 ## Repository contents
 
